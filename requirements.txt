@@ -1,0 +1,18 @@
+# ============================================================
+# AI Data Engineering Assistant - Dependencies
+# ============================================================
+
+# Core UI framework
+streamlit>=1.35.0
+
+# Groq API client (fast LLM inference)
+groq>=0.9.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Database ORM (SQLite chat history)
+sqlalchemy>=2.0.0
+
+# Data manipulation
+pandas>=2.0.0
